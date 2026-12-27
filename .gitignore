@@ -1,0 +1,6 @@
+# No subir
+version-anterior/
+Gemini_Generated_Image_*
+upds_logo-*
+.vercel
+.env*

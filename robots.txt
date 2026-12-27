@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://francoruiz.vercel.app/sitemap.xml
