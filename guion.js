@@ -52,7 +52,7 @@ function moverNombre(t) {
 }
 
 /* Palabra que cambia en la portada */
-const giro = $("#giro"), oficios = ["sistemas web", "bases de datos", "paneles en vivo", "con agentes de IA"];
+const giro = $("#giro"), oficios = ["sistemas web", "bases de datos", "con agentes de IA"];
 let oficio = 0;
 setInterval(() => {
   if (quieto || document.hidden || !visibles.has(portada)) return;
